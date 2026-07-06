@@ -12,12 +12,12 @@ This repository is the public release and download page. Source code is maintain
 
 Get the latest installers and checksums from the [Releases](https://github.com/SlamminMofo/Slammin-Player/releases) page.
 
-V1.1.0 provides:
+V1.1.5 provides:
 
 | Platform | Format | File |
 | --- | --- | --- |
-| Windows | VST3 x64 | `SlamminPlayer-V1.1.0-Windows-VST3-x64.zip` |
-| macOS | AUv2 universal | `SlamminPlayer-1.1.0-macOS-AU-universal.zip` |
+| Windows | VST3 x64 | `SlamminPlayer-1.1.5-Windows-VST3-x64.zip` |
+| macOS | AUv2 universal | `SlamminPlayer-1.1.5-macOS-AU-universal.zip` |
 
 ## Installation
 
